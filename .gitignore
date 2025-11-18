@@ -1,0 +1,6 @@
+tboard_env/
+logs/
+*.logs
+*.DS_Store
+.vscode/
+.idea/
